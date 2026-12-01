@@ -15,8 +15,8 @@ const Card = ({
 		<div className='group rounded-lg border border-gray-300/20 bg-white/10 shadow-sm backdrop-blur-sm transition-all hover:border-gray-300 hover:bg-white/25'>
 			<div className='flex flex-col items-center p-6 text-center'>
 				<span className='mb-3 text-3xl'>{icon}</span>
-				<h3 className='font-semibold text-lg text-white/70'>{title}</h3>
-				<p className='mt-1 font-bold text-2xl text-white'>{time}</p>
+				<h3 className='text-lg font-semibold text-white/70'>{title}</h3>
+				<p className='mt-1 text-2xl font-bold text-white'>{time}</p>
 				<p className='mt-2 text-sm text-white/70'>{description}</p>
 			</div>
 		</div>
@@ -28,7 +28,7 @@ export const Schedules = () => {
 		<section className='container mx-auto mt-48 px-4 pb-20' id='horários'>
 			<div className='mx-auto flex max-w-4xl flex-col items-center justify-center text-center'>
 				<Badge className='mb-6 bg-white/10'>🕓 Programação</Badge>
-				<h2 className='font-bold font-display text-4xl leading-tight tracking-tight md:text-5xl lg:text-6xl'>
+				<h2 className='font-display text-4xl leading-tight font-bold tracking-tight md:text-5xl lg:text-6xl'>
 					Horário dos cultos
 				</h2>
 				<p className='text-lg text-white/70 sm:text-xl'>Acompanhe nossas transmissões regulares</p>
